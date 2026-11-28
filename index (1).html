@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박여원 | 회계학과 · 재무 포트폴리오</title>
+<meta name="description" content="회계학과 박여원의 포트폴리오 — 세무회계 인턴 3년, STO 회계처리 논문 수상, 기업 리서치 경험">
+<style>
+  :root{
+    --navy:#14284b; --navy-2:#1f3a68; --navy-soft:#e8edf6; --ink:#1b2333;
+    --muted:#5b6578; --line:#dfe4ee; --bg:#ffffff; --bg-2:#f6f8fc; --accent:#3a6fd8;
+    --gold:#c9a24a; --radius:16px; --shadow:0 10px 30px rgba(20,40,75,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.7;word-break:keep-all;overflow-x:hidden}
+  a{color:inherit}
+  img,svg{display:block;max-width:100%}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:8px 14px;border-radius:8px;z-index:100}
+  .skip:focus{left:12px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:1.1rem;color:var(--navy);text-decoration:none;letter-spacing:-.02em}
+  .logo span{color:var(--accent)}
+  .menu{display:flex;gap:4px;list-style:none}
+  .menu a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+  .menu a:hover,.menu a.active{color:var(--navy);background:var(--navy-soft)}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:18px;height:2px;background:var(--navy);margin:auto;position:relative;transition:.2s}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+  .menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+  .menu-btn[aria-expanded="true"] span{background:transparent}
+  .menu-btn[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+  .menu-btn[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+  /* Hero */
+  .hero{background:linear-gradient(180deg,var(--bg-2),#fff);padding:72px 0 64px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .eyebrow{display:inline-block;font-size:.85rem;font-weight:700;color:var(--navy-2);background:var(--navy-soft);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.3;letter-spacing:-.03em;color:var(--navy);margin-bottom:18px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lead{color:var(--muted);font-size:1.05rem;max-width:34em;margin-bottom:28px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px;max-width:520px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .stat b{display:block;font-size:1.35rem;color:var(--navy);letter-spacing:-.02em}
+  .stat small{color:var(--muted);font-size:.82rem}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--navy);cursor:pointer;font-size:.97rem;font-family:inherit;transition:.2s}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{background:var(--navy-2)}
+  .btn-ghost{background:#fff;color:var(--navy)}
+  .btn-ghost:hover{background:var(--navy-soft)}
+
+  /* Scene */
+  .scene-box{position:relative}
+  .scene-stage{perspective:900px}
+  .scene-motion{will-change:transform;transform-style:preserve-3d}
+  .scene-motion svg{width:100%;height:auto;filter:drop-shadow(0 18px 24px rgba(20,40,75,.12))}
+  .scene-caption{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:10px}
+  .scene-caption p{font-size:.86rem;color:var(--muted)}
+  .pause-btn{flex-shrink:0;background:#fff;border:1px solid var(--line);color:var(--navy);border-radius:999px;padding:7px 14px;font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit}
+  .pause-btn:hover{background:var(--navy-soft)}
+
+  /* Sections */
+  section{padding:84px 0}
+  .alt{background:var(--bg-2)}
+  .sec-head{margin-bottom:36px}
+  .sec-head .num{font-size:.85rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+  h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);letter-spacing:-.03em;line-height:1.35}
+  .sec-head p{color:var(--muted);margin-top:8px}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+  .about-text p+p{margin-top:12px}
+  .about-text strong{color:var(--navy)}
+  .facts{list-style:none;display:grid;gap:14px}
+  .facts li{display:flex;gap:14px;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:12px}
+  .facts li:last-child{border:0;padding-bottom:0}
+  .facts span{flex:0 0 74px;color:var(--muted);font-size:.88rem;font-weight:600}
+  .facts b{color:var(--ink);font-weight:600}
+
+  /* Projects */
+  .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .project{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+  .project:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,40,75,.12)}
+  .tag{font-size:.78rem;font-weight:700;color:var(--navy-2);background:var(--navy-soft);padding:4px 10px;border-radius:999px;align-self:flex-start;margin-bottom:14px}
+  .project h3{font-size:1.15rem;color:var(--navy);line-height:1.45;margin-bottom:10px;letter-spacing:-.02em}
+  .project p{color:var(--muted);font-size:.94rem;flex:1}
+  .awards{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
+  .award{font-size:.78rem;font-weight:700;color:#7a5a12;background:#fbf3df;border:1px solid #efdcaa;padding:3px 9px;border-radius:999px}
+  .more{margin-top:18px;align-self:flex-start;background:none;border:0;color:var(--accent);font-weight:700;cursor:pointer;font-size:.94rem;font-family:inherit;padding:4px 0}
+  .more:hover{text-decoration:underline}
+
+  /* Skills */
+  .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .skill h3{font-size:1.05rem;color:var(--navy);margin-bottom:6px;display:flex;align-items:center;gap:10px}
+  .skill h3 i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;font-size:.95rem}
+  .skill p{color:var(--muted);font-size:.94rem}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .chip{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--navy-2);background:#fff}
+
+  /* Timeline */
+  .timeline{list-style:none;position:relative;padding-left:28px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .timeline>li{position:relative;padding-bottom:26px}
+  .timeline>li:last-child{padding-bottom:0}
+  .timeline>li::before{content:"";position:absolute;left:-28px;top:8px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+  .timeline>li.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px rgba(58,111,216,.18)}
+  .t-date{font-size:.85rem;font-weight:700;color:var(--accent)}
+  .t-title{font-size:1.08rem;font-weight:700;color:var(--navy);margin:2px 0 6px}
+  .t-body{color:var(--muted);font-size:.94rem}
+  .t-body ul{margin:6px 0 0 18px}
+
+  /* Contact */
+  .contact{background:var(--navy);color:#fff;text-align:center}
+  .contact h2{color:#fff}
+  .contact p{color:#c8d3ea;margin:10px 0 26px}
+  .mail{display:inline-flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .contact .btn-primary{background:#fff;color:var(--navy);border-color:#fff}
+  .contact .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+  .contact .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .toast{display:block;height:1.4em;margin-top:12px;font-size:.88rem;color:#c8d3ea}
+  footer{background:#0e1d38;color:#8e9bb8;text-align:center;font-size:.85rem;padding:22px 0}
+
+  /* Dialog */
+  dialog{margin:auto;border:0;border-radius:20px;padding:0;width:min(640px,calc(100% - 32px));max-height:85vh;box-shadow:0 30px 80px rgba(0,0,0,.25);color:var(--ink)}
+  dialog::backdrop{background:rgba(14,29,56,.55)}
+  .dlg-head{position:sticky;top:0;background:#fff;padding:24px 26px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+  .dlg-head h3{color:var(--navy);font-size:1.2rem;line-height:1.45}
+  .x{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.2rem;cursor:pointer;color:var(--navy)}
+  .dlg-body{padding:20px 26px 28px}
+  .dlg-body dl{display:grid;gap:16px}
+  .dlg-body dt{font-weight:800;color:var(--navy-2);font-size:.9rem}
+  .dlg-body dd{color:var(--ink);font-size:.96rem;margin-top:2px}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .scene-box{max-width:520px;margin-inline:auto;width:100%}
+    .about-grid{grid-template-columns:1fr}
+    .projects{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:720px){
+    .menu-btn{display:block}
+    .menu{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:10px 20px 16px;box-shadow:0 12px 20px rgba(20,40,75,.08)}
+    .menu.open{display:flex}
+    .menu a{padding:12px 14px}
+  }
+  @media (max-width:600px){
+    section{padding:64px 0}
+    .hero{padding:44px 0 48px}
+    .projects,.skills{grid-template-columns:1fr}
+    .stats{gap:8px}
+    .stat{padding:12px}
+    .stat b{font-size:1.15rem}
+    .card,.project{padding:22px}
+    .facts span{flex-basis:64px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .project{transition:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header>
+  <nav class="wrap nav" aria-label="주요 메뉴">
+    <a class="logo" href="#top">박여원<span>.</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="메뉴 열기"><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#about">소개</a></li>
+      <li><a href="#projects">프로젝트</a></li>
+      <li><a href="#skills">역량</a></li>
+      <li><a href="#activities">활동</a></li>
+      <li><a href="#contact">연락</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">회계학과 · 재무팀 지원</span>
+        <h1>숫자 뒤의 흐름을 읽는<br><em>재무 인재</em>, 박여원입니다</h1>
+        <p class="lead">세무회계 사무소에서 3년 동안 실무를 익히고, 토큰증권(STO)의 회계처리와 가치평가를 연구했습니다. 정확한 장부에서 시작해 기업의 가치를 설명하는 재무 담당자가 되고 싶습니다.</p>
+        <div class="stats">
+          <div class="stat"><b>4.0<small style="font-size:.8rem"> / 4.5</small></b><small>전공 학점</small></div>
+          <div class="stat"><b>3년</b><small>세무회계 인턴</small></div>
+          <div class="stat"><b>2회</b><small>논문 수상</small></div>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="#projects">프로젝트 보기 →</a>
+          <a class="btn btn-ghost" href="#contact">연락하기</a>
+        </div>
+      </div>
+
+      <div class="scene-box">
+        <div class="scene-stage">
+          <div class="scene-motion" aria-describedby="scene-desc">
+            <svg viewBox="0 0 480 400" role="img" aria-labelledby="scene-title">
+              <title id="scene-title">재무 데이터를 분석하는 작업실 일러스트</title>
+              <defs>
+                <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf0fa"/><stop offset="1" stop-color="#dbe4f3"/></linearGradient>
+                <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a876"/><stop offset="1" stop-color="#b98455"/></linearGradient>
+                <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef3fb"/></linearGradient>
+                <linearGradient id="hoodie" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a80"/><stop offset="1" stop-color="#14284b"/></linearGradient>
+                <radialGradient id="face" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffe9d8"/><stop offset="1" stop-color="#f6cfb2"/></radialGradient>
+              </defs>
+              <!-- backdrop -->
+              <rect x="20" y="20" width="440" height="300" rx="36" fill="url(#wall)"/>
+              <circle cx="400" cy="70" r="28" fill="#fff" opacity=".7"/>
+              <!-- wall chart frame -->
+              <rect x="52" y="48" width="86" height="62" rx="8" fill="#fff" stroke="#c9d5ea" stroke-width="2"/>
+              <polyline points="62,96 80,84 96,90 112,70 128,62" fill="none" stroke="#3a6fd8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="128" cy="62" r="3.5" fill="#c9a24a"/>
+              <!-- monitors -->
+              <g>
+                <rect x="110" y="120" width="128" height="88" rx="10" fill="#14284b"/>
+                <rect x="117" y="127" width="114" height="74" rx="5" fill="url(#screen)"/>
+                <!-- spreadsheet -->
+                <rect x="122" y="132" width="104" height="10" rx="2" fill="#dbe4f3"/>
+                <g stroke="#dfe4ee" stroke-width="1">
+                  <line x1="122" y1="152" x2="226" y2="152"/><line x1="122" y1="162" x2="226" y2="162"/><line x1="122" y1="172" x2="226" y2="172"/><line x1="122" y1="182" x2="226" y2="182"/><line x1="122" y1="192" x2="226" y2="192"/>
+                  <line x1="150" y1="144" x2="150" y2="196"/><line x1="188" y1="144" x2="188" y2="196"/>
+                </g>
+                <rect x="190" y="164" width="34" height="7" rx="1.5" fill="#3a6fd8" opacity=".35"/>
+                <rect x="126" y="146" width="18" height="4" rx="2" fill="#5b6578" opacity=".5"/>
+                <rect x="126" y="156" width="20" height="4" rx="2" fill="#5b6578" opacity=".5"/>
+                <rect x="126" y="166" width="16" height="4" rx="2" fill="#5b6578" opacity=".5"/>
+                <rect x="126" y="176" width="20" height="4" rx="2" fill="#5b6578" opacity=".5"/>
+                <rect x="160" y="186" width="60" height="4" rx="2" fill="#14284b" opacity=".7"/>
+                <rect x="166" y="208" width="16" height="16" fill="#14284b"/>
+                <rect x="150" y="222" width="48" height="6" rx="3" fill="#14284b"/>
+              </g>
+              <g>
+                <rect x="246" y="120" width="128" height="88" rx="10" fill="#14284b"/>
+                <rect x="253" y="127" width="114" height="74" rx="5" fill="url(#screen)"/>
+                <!-- bar chart -->
+                <line x1="262" y1="190" x2="358" y2="190" stroke="#c9d5ea" stroke-width="1.5"/>
+                <rect x="268" y="166" width="12" height="24" rx="2" fill="#9db6e6"/>
+                <rect x="288" y="156" width="12" height="34" rx="2" fill="#6d93dd"/>
+                <rect x="308" y="160" width="12" height="30" rx="2" fill="#9db6e6"/>
+                <rect x="328" y="144" width="12" height="46" rx="2" fill="#3a6fd8"/>
+                <rect x="348" y="136" width="12" height="54" rx="2" fill="#14284b"/>
+                <polyline points="274,160 294,148 314,152 334,136 354,128" fill="none" stroke="#c9a24a" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="302" y="208" width="16" height="16" fill="#14284b"/>
+                <rect x="286" y="222" width="48" height="6" rx="3" fill="#14284b"/>
+              </g>
+              <!-- desk shadow + desk -->
+              <ellipse cx="240" cy="372" rx="200" ry="14" fill="#14284b" opacity=".10"/>
+              <rect x="40" y="228" width="400" height="22" rx="8" fill="url(#wood)"/>
+              <rect x="40" y="244" width="400" height="6" rx="3" fill="#a87447" opacity=".6"/>
+              <rect x="70" y="250" width="16" height="116" rx="4" fill="#b98455"/>
+              <rect x="394" y="250" width="16" height="116" rx="4" fill="#b98455"/>
+              <!-- plant -->
+              <g>
+                <path d="M78 228 L74 196 Q73 190 79 190 L105 190 Q111 190 110 196 L106 228 Z" fill="#f4f6fa" stroke="#c9d5ea" stroke-width="2"/>
+                <path d="M92 190 C80 170 66 168 60 150 C76 152 88 162 92 186" fill="#4f9a76"/>
+                <path d="M92 190 C96 166 110 152 122 146 C120 164 108 176 94 188" fill="#3e8565"/>
+                <path d="M92 190 C90 168 92 150 96 136 C104 152 102 172 94 188" fill="#5fb088"/>
+              </g>
+              <!-- mug -->
+              <g>
+                <rect x="384" y="198" width="26" height="30" rx="6" fill="#fff" stroke="#c9d5ea" stroke-width="2"/>
+                <path d="M410 206 q12 0 12 9 q0 9 -12 9" fill="none" stroke="#c9d5ea" stroke-width="3"/>
+                <rect x="384" y="206" width="26" height="6" fill="#3a6fd8" opacity=".85"/>
+                <path d="M392 192 q-4 -6 0 -12 q4 -6 0 -12" fill="none" stroke="#9db6e6" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+                <path d="M402 192 q-4 -6 0 -12" fill="none" stroke="#9db6e6" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+              </g>
+              <!-- calculator -->
+              <g transform="rotate(-8 352 224)">
+                <rect x="336" y="208" width="34" height="22" rx="4" fill="#e8edf6" stroke="#c9d5ea" stroke-width="1.5"/>
+                <rect x="340" y="211" width="26" height="6" rx="1.5" fill="#14284b"/>
+                <g fill="#9db6e6"><circle cx="344" cy="222" r="1.8"/><circle cx="350" cy="222" r="1.8"/><circle cx="356" cy="222" r="1.8"/><circle cx="362" cy="222" r="1.8" fill="#c9a24a"/><circle cx="344" cy="227" r="1.8"/><circle cx="350" cy="227" r="1.8"/><circle cx="356" cy="227" r="1.8"/></g>
+              </g>
+              <!-- character -->
+              <g>
+                <ellipse cx="240" cy="366" rx="70" ry="8" fill="#14284b" opacity=".12"/>
+                <path d="M182 362 Q178 286 240 280 Q302 286 298 362 Z" fill="url(#hoodie)"/>
+                <path d="M224 284 L240 302 L256 284" fill="none" stroke="#e8edf6" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="240" cy="256" r="40" fill="url(#face)"/>
+                <path d="M200 252 Q198 214 240 212 Q284 214 280 254 Q270 230 246 228 Q222 230 200 252Z" fill="#2b2420"/>
+                <path d="M200 252 Q196 270 204 284" fill="none" stroke="#2b2420" stroke-width="7" stroke-linecap="round"/>
+                <path d="M280 254 Q284 270 276 284" fill="none" stroke="#2b2420" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="226" cy="258" r="4" fill="#2b2420"/><circle cx="254" cy="258" r="4" fill="#2b2420"/>
+                <circle cx="227.5" cy="256.5" r="1.3" fill="#fff"/><circle cx="255.5" cy="256.5" r="1.3" fill="#fff"/>
+                <ellipse cx="216" cy="270" rx="6" ry="3.5" fill="#f3a6a0" opacity=".6"/><ellipse cx="264" cy="270" rx="6" ry="3.5" fill="#f3a6a0" opacity=".6"/>
+                <path d="M233 272 Q240 278 247 272" fill="none" stroke="#2b2420" stroke-width="2.4" stroke-linecap="round"/>
+                <!-- arms on desk edge -->
+                <ellipse cx="196" cy="236" rx="16" ry="9" fill="#2a4a80"/>
+                <ellipse cx="284" cy="236" rx="16" ry="9" fill="#2a4a80"/>
+              </g>
+              <!-- keyboard (in front of hands) -->
+              <rect x="206" y="232" width="68" height="10" rx="3" fill="#f4f6fa" stroke="#c9d5ea" stroke-width="1.5"/>
+            </svg>
+          </div>
+        </div>
+        <div class="scene-caption">
+          <p id="scene-desc">듀얼 모니터로 장부(스프레드시트)와 실적 차트를 함께 보는 작업실이에요. 숫자를 정확히 정리하고, 그 흐름을 읽어 설명하는 제 일하는 방식을 그렸어요.</p>
+          <button class="pause-btn" type="button" aria-pressed="false">움직임 멈춤</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="num">01 · ABOUT</div>
+        <h2>정확한 기록에서 시작해,<br>기업의 가치를 설명합니다</h2>
+      </div>
+      <div class="about-grid">
+        <div class="card about-text reveal">
+          <p>회계학을 전공하며 <strong>전공 학점 4.0/4.5</strong>로 재무회계의 기본기를 다졌습니다. 2023년 12월부터는 <strong>온누리세무회계</strong>에서 학기 중에는 주 2회, 방학에는 풀타임으로 일하며 실제 장부와 신고 업무가 돌아가는 방식을 익혔습니다.</p>
+          <p>실무에서 쌓은 감각을 연구로 넓혀, 캡스톤 디자인에서 <strong>STO(토큰증권)의 회계처리와 가치평가</strong>를 주제로 논문을 썼고 국제회계학회 장려상과 교내대회 우수상을 받았습니다.</p>
+          <p>금융학회 기업 리서치와 교내 컨퍼런스 예산 기획까지 경험하며, 숫자를 맞추는 일과 숫자로 의사결정을 돕는 일 모두에 관심을 갖게 되었습니다. 이 경험을 바탕으로 <strong>재무팀</strong>에서 일하고 싶습니다.</p>
+        </div>
+        <div class="card reveal">
+          <ul class="facts">
+            <li><span>전공</span><b>회계학과</b></li>
+            <li><span>학점</span><b>4.0 / 4.5</b></li>
+            <li><span>희망 직무</span><b>재무팀 (재무회계 · 자금 · 예산)</b></li>
+            <li><span>실무</span><b>온누리세무회계 인턴 3년</b></li>
+            <li><span>수상</span><b>국제회계학회 장려상 · 교내대회 우수상</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="num">02 · PROJECTS</div>
+        <h2>무엇을, 어떻게 해냈는지</h2>
+        <p>카드의 ‘자세히 보기’에서 문제 · 역할 · 방법 · 결과 · 배운 점을 볼 수 있어요.</p>
+      </div>
+      <div class="projects">
+        <article class="project reveal">
+          <span class="tag">캡스톤 디자인 · 논문</span>
+          <h3>STO(토큰증권)의 회계처리와 가치평가</h3>
+          <p>새로운 자산인 토큰증권을 기존 회계기준으로 어떻게 인식·측정하고, 어떤 방법으로 가치를 평가할 수 있는지 연구했습니다.</p>
+          <div class="awards"><span class="award">🏅 국제회계학회 장려상</span><span class="award">🏆 교내대회 우수상</span></div>
+          <button class="more" type="button" data-project="sto">자세히 보기 →</button>
+        </article>
+        <article class="project reveal">
+          <span class="tag">금융학회 컨센서스 3기</span>
+          <h3>기업 리서치 활동</h3>
+          <p>관심 기업의 사업 구조와 재무제표를 분석하고, 투자 관점에서 기업을 설명하는 리서치를 진행했습니다.</p>
+          <button class="more" type="button" data-project="research">자세히 보기 →</button>
+        </article>
+        <article class="project reveal">
+          <span class="tag">학생혁신서포터즈 5기</span>
+          <h3>교내 컨퍼런스 예산 수립 · 기획</h3>
+          <p>컨퍼런스팀에서 예산 수립을 포함한 기획서 작성, 장소 대여, 비전혁신원 홍보를 맡았습니다.</p>
+          <button class="more" type="button" data-project="conference">자세히 보기 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="num">03 · SKILLS</div>
+        <h2>실무에서 써 본 도구와 역량</h2>
+      </div>
+      <div class="skills">
+        <div class="card skill reveal">
+          <h3><i>X</i>Excel</h3>
+          <p>자료 정리·집계와 실무 서식 작성에 익숙합니다. 인턴 업무와 리서치, 예산 기획에서 꾸준히 사용했습니다.</p>
+          <div class="chips"><span class="chip">함수 · 수식</span><span class="chip">피벗 테이블</span><span class="chip">데이터 정리</span></div>
+        </div>
+        <div class="card skill reveal">
+          <h3><i>D</i>더존 위하고</h3>
+          <p>세무회계 사무소 실무 환경에서 더존 위하고를 사용해 본 경험이 있습니다.</p>
+          <div class="chips"><span class="chip">회계 프로그램</span><span class="chip">세무회계 실무</span></div>
+        </div>
+        <div class="card skill reveal">
+          <h3><i>₩</i>회계 · 재무 지식</h3>
+          <p>전공 학점 4.0/4.5의 재무회계 기본기에, STO 논문을 쓰며 새로운 자산의 회계처리와 가치평가를 깊이 공부했습니다.</p>
+          <div class="chips"><span class="chip">재무회계</span><span class="chip">가치평가</span><span class="chip">재무제표 분석</span></div>
+        </div>
+        <div class="card skill reveal">
+          <h3><i>✎</i>기획 · 문서 작성</h3>
+          <p>컨퍼런스 예산 수립과 기획서 작성, 기업 리서치 보고서와 논문 작성을 통해 숫자를 근거로 설명하는 글쓰기를 익혔습니다.</p>
+          <div class="chips"><span class="chip">예산 수립</span><span class="chip">기획서</span><span class="chip">리서치 보고서</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES -->
+  <section id="activities" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="num">04 · EXPERIENCE</div>
+        <h2>경력과 활동</h2>
+      </div>
+      <div class="card reveal">
+        <ol class="timeline">
+          <li class="now">
+            <div class="t-date">2023.12 – 2026.12</div>
+            <div class="t-title">온누리세무회계 · 인턴</div>
+            <div class="t-body">학기 중 주 2회 파트타임, 방학 중 풀타임으로 3년간 근무했습니다. 실제 고객사의 회계·세무 업무 흐름을 가까이에서 익혔습니다.</div>
+          </li>
+          <li>
+            <div class="t-date">2025.08 – 2025.12</div>
+            <div class="t-title">가톨릭대 금융학회 컨센서스 3기 · 기업 리서치</div>
+            <div class="t-body">기업 분석과 리서치 활동에 참여했습니다.</div>
+          </li>
+          <li>
+            <div class="t-date">캡스톤 디자인</div>
+            <div class="t-title">STO의 회계처리와 가치평가 논문</div>
+            <div class="t-body">국제회계학회 장려상, 교내대회 우수상</div>
+          </li>
+          <li>
+            <div class="t-date">2024.08 – 2024.12</div>
+            <div class="t-title">비전혁신원 학생혁신서포터즈 5기 · 컨퍼런스팀</div>
+            <div class="t-body">
+              <ul><li>예산 수립 등 기획서 작성</li><li>컨퍼런스 장소 대여</li><li>비전혁신원 홍보</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="num" style="color:#9db6e6;font-weight:800;font-size:.85rem;letter-spacing:.08em">05 · CONTACT</div>
+      <h2>함께 일할 기회를 기다립니다</h2>
+      <p>포트폴리오에 대한 질문이나 제안은 이메일로 편하게 연락해 주세요.</p>
+      <div class="mail">
+        <a class="btn btn-primary" href="mailto:pyw3867@naver.com">✉ pyw3867@naver.com</a>
+        <button class="btn btn-ghost" type="button" id="copy-mail">주소 복사</button>
+      </div>
+      <span class="toast" role="status" aria-live="polite"></span>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 박여원 · Portfolio</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-head">
+    <h3 id="dlg-title"></h3>
+    <button class="x" type="button" aria-label="닫기">×</button>
+  </div>
+  <div class="dlg-body"><dl id="dlg-list"></dl></div>
+</dialog>
+
+<script>
+(() => {
+  /* ---------- 프로젝트 상세 내용 ---------- */
+  const PROJECTS = {
+    sto: {
+      title: "STO(토큰증권)의 회계처리와 가치평가",
+      items: [
+        ["문제", "토큰증권(STO)은 새로운 형태의 자산이라, 기존 회계기준으로 어떻게 분류하고 측정해야 하는지 기준이 아직 명확하지 않았습니다."],
+        ["내 역할", "캡스톤 디자인 논문 작성에 참여해 STO의 회계처리 방안과 가치평가 방법을 연구했습니다."],
+        ["방법", "관련 회계기준과 선행 연구를 검토해 STO의 자산 성격을 분류하고, 상황별 회계처리와 적용할 수 있는 가치평가 방법을 비교했습니다."],
+        ["결과", "국제회계학회 장려상, 교내대회 우수상을 받았습니다."],
+        ["배운 점", "새로운 거래가 등장했을 때 기준서의 원칙으로 돌아가 판단하는 법, 그리고 복잡한 내용을 근거와 함께 설득력 있게 정리하는 법을 배웠습니다."]
+      ]
+    },
+    research: {
+      title: "금융학회 컨센서스 3기 · 기업 리서치",
+      items: [
+        ["기간", "2025.08 – 2025.12"],
+        ["문제", "재무제표의 숫자만으로는 기업을 이해하기 어렵기 때문에, 사업 구조와 산업 환경을 함께 보는 분석이 필요했습니다."],
+        ["내 역할", "가톨릭대 금융학회 컨센서스 3기로 기업 리서치 활동에 참여했습니다."],
+        ["방법", "기업의 공시 자료와 재무제표를 바탕으로 사업 구조와 실적 흐름을 정리하고, 리서치 결과를 공유했습니다."],
+        ["배운 점", "회계 숫자를 기업 가치와 연결해 읽는 시각을 길렀고, 재무팀에서 경영진에게 숫자를 설명하는 일에 관심이 커졌습니다."]
+      ]
+    },
+    conference: {
+      title: "교내 컨퍼런스 예산 수립 · 기획",
+      items: [
+        ["기간", "2024.08 – 2024.12 · 비전혁신원 학생혁신서포터즈 5기 컨퍼런스팀"],
+        ["문제", "정해진 예산 안에서 교내 컨퍼런스를 준비하고, 많은 학생이 참여하도록 알려야 했습니다."],
+        ["내 역할", "예산 수립을 포함한 기획서 작성, 장소 대여, 비전혁신원 홍보를 맡았습니다."],
+        ["방법", "필요한 항목별로 비용을 나눠 예산을 세우고 기획서로 정리했으며, 장소 섭외와 홍보 일정을 함께 관리했습니다."],
+        ["배운 점", "예산은 숫자를 맞추는 일을 넘어 우선순위를 정하는 의사결정이라는 것을 배웠습니다. 재무팀의 예산 관리 업무와 직접 이어지는 경험입니다."]
+      ]
+    }
+  };
+
+  /* ---------- 상세 보기 (dialog) ---------- */
+  const dlg = document.getElementById("dlg");
+  const dlgTitle = document.getElementById("dlg-title");
+  const dlgList = document.getElementById("dlg-list");
+  let lastFocus = null;
+  document.querySelectorAll("[data-project]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const p = PROJECTS[btn.dataset.project];
+      dlgTitle.textContent = p.title;
+      dlgList.innerHTML = "";
+      p.items.forEach(([k, v]) => {
+        const dt = document.createElement("dt"); dt.textContent = k;
+        const dd = document.createElement("dd"); dd.textContent = v;
+        dlgList.append(dt, dd);
+      });
+      lastFocus = btn;
+      dlg.showModal();
+      dlg.querySelector(".x").focus();
+    });
+  });
+  dlg.querySelector(".x").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener("close", () => lastFocus && lastFocus.focus());
+
+  /* ---------- 모바일 메뉴 ---------- */
+  const menuBtn = document.querySelector(".menu-btn");
+  const menu = document.getElementById("menu");
+  const setMenu = open => {
+    menu.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", open);
+    menuBtn.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+  };
+  menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+  menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("open")) { setMenu(false); menuBtn.focus(); } });
+
+  /* ---------- 현재 섹션 메뉴 표시 + 등장 효과 ---------- */
+  const links = [...menu.querySelectorAll("a")];
+  if ("IntersectionObserver" in window) {
+    const secObs = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) links.forEach(l => l.classList.toggle("active", l.getAttribute("href") === "#" + en.target.id));
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    document.querySelectorAll("main section[id]").forEach(s => secObs.observe(s));
+
+    const revObs = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); revObs.unobserve(en.target); } });
+    }, { threshold: .12 });
+    document.querySelectorAll(".reveal").forEach(el => revObs.observe(el));
+  } else {
+    document.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
+  }
+
+  /* ---------- 이메일 복사 ---------- */
+  const toast = document.querySelector(".toast");
+  document.getElementById("copy-mail").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText("pyw3867@naver.com"); toast.textContent = "이메일 주소를 복사했어요."; }
+    catch { toast.textContent = "복사가 안 되면 pyw3867@naver.com 을 직접 적어 주세요."; }
+    setTimeout(() => toast.textContent = "", 2500);
+  });
+
+  /* ---------- 작업실 움직임 ---------- */
+  // 설정값: 숫자만 바꾸면 움직임 크기가 달라져요
+  const MOTION = {
+    floatPx: 5,      // 위아래로 떠 있는 폭 (px)
+    floatSec: 7,     // 한 번 오르내리는 주기 (초)
+    mouseMovePx: 10, // 마우스를 따라 좌우·상하 이동하는 최대 폭 (px)
+    tiltDeg: 4,      // 최대 기울기 (도)
+    scrollPx: 20     // 스크롤할 때 위로 이동하는 최대 폭 (px)
+  };
+  const scene = document.querySelector(".scene-motion");
+  const pauseBtn = document.querySelector(".pause-btn");
+  const reduceMQ = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const fineMQ = window.matchMedia("(hover: hover) and (pointer: fine)");
+
+  let paused = reduceMQ.matches;
+  let rafId = null;
+  let target = { x: 0, y: 0 }, cur = { x: 0, y: 0 };
+
+  const updateBtn = () => {
+    pauseBtn.textContent = paused ? "움직임 재생" : "움직임 멈춤";
+    pauseBtn.setAttribute("aria-pressed", String(paused));
+  };
+
+  window.addEventListener("mousemove", e => {
+    if (!fineMQ.matches) return;
+    const r = scene.getBoundingClientRect();
+    const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    target.x = Math.max(-1, Math.min(1, (e.clientX - cx) / (window.innerWidth / 2)));
+    target.y = Math.max(-1, Math.min(1, (e.clientY - cy) / (window.innerHeight / 2)));
+  }, { passive: true });
+  document.addEventListener("mouseleave", () => { target.x = 0; target.y = 0; });
+
+  function frame(t) {
+    const float = Math.sin((t / 1000) * (2 * Math.PI / MOTION.floatSec)) * MOTION.floatPx;
+    const scrollUp = Math.min(window.scrollY * 0.05, MOTION.scrollPx);
+    if (!fineMQ.matches) { target.x = 0; target.y = 0; }
+    cur.x += (target.x - cur.x) * 0.06;
+    cur.y += (target.y - cur.y) * 0.06;
+    scene.style.transform =
+      `translate3d(${(cur.x * MOTION.mouseMovePx).toFixed(2)}px, ${(float - scrollUp + cur.y * MOTION.mouseMovePx * 0.5).toFixed(2)}px, 0) ` +
+      `rotateY(${(cur.x * MOTION.tiltDeg).toFixed(2)}deg) rotateX(${(-cur.y * MOTION.tiltDeg).toFixed(2)}deg)`;
+    rafId = requestAnimationFrame(frame);
+  }
+  const start = () => { if (!paused && !document.hidden && rafId === null) rafId = requestAnimationFrame(frame); };
+  const stop = () => { if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; } };
+
+  pauseBtn.addEventListener("click", () => {
+    paused = !paused; updateBtn();
+    if (paused) { stop(); scene.style.transform = ""; } else start();
+  });
+  document.addEventListener("visibilitychange", () => document.hidden ? stop() : start());
+  reduceMQ.addEventListener?.("change", e => { paused = e.matches; updateBtn(); paused ? (stop(), scene.style.transform = "") : start(); });
+
+  updateBtn();
+  start();
+})();
+</script>
+</body>
+</html>
