@@ -61,7 +61,7 @@
   .scene-stage{perspective:900px}
   .scene-motion{will-change:transform;transform-style:preserve-3d}
   .scene-motion svg{width:100%;height:auto;filter:drop-shadow(0 18px 24px rgba(20,40,75,.12))}
-  .scene-caption{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:10px}
+  .scene-caption{display:flex;align-items:flex-start;justify-content:flex-end;gap:12px;margin-top:10px}
   .scene-caption p{font-size:.86rem;color:var(--muted)}
   .pause-btn{flex-shrink:0;background:#fff;border:1px solid var(--line);color:var(--navy);border-radius:999px;padding:7px 14px;font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit}
   .pause-btn:hover{background:var(--navy-soft)}
@@ -220,7 +220,7 @@
 
       <div class="scene-box">
         <div class="scene-stage">
-          <div class="scene-motion" aria-describedby="scene-desc">
+          <div class="scene-motion">
             <svg viewBox="0 0 480 400" role="img" aria-labelledby="scene-title">
               <title id="scene-title">재무 데이터를 분석하는 작업실 일러스트</title>
               <defs>
@@ -320,7 +320,7 @@
           </div>
         </div>
         <div class="scene-caption">
-          <p id="scene-desc">듀얼 모니터로 엑셀 장부와 차트를 함께 보는 작업실이에요. 숫자를 하나하나 대조해 확인하고, 그 결과를 알기 쉽게 설명하는 제 일하는 방식을 그렸어요.</p>
+          
           <button class="pause-btn" type="button" aria-pressed="false">움직임 멈춤</button>
         </div>
       </div>
@@ -474,13 +474,13 @@
           <h3 class="exp-h">수상 · 활동</h3>
           <ol class="timeline">
             <li>
-              <div class="t-date">2026</div>
+              <div class="t-date">2026.10</div>
               <div class="t-title">한국국제회계학회 주관 대학생 회계사례 경진대회 · 장려상</div>
-              <div class="t-body">교내 수상 논문을 보완해 본선에 진출했고, 20여 개 팀 중 4위를 했습니다.</div>
+              <div class="t-body">교내 수상 논문을 「STO 법제화에 따른 발행자 회계처리 및 가치평가 체계에 관한 연구: 음악 저작재산권 STO를 중심으로」로 보완해 본선에 진출했고, 20여 개 팀 중 4위를 했습니다.</div>
             </li>
             <li>
-              <div class="t-date">2026</div>
-              <div class="t-title">교내 회계학술제 · 우수상</div>
+              <div class="t-date">2026.06</div>
+              <div class="t-title">교내 제30회 회계학술제 · 우수상</div>
               <div class="t-body">「STO 법제화에 따른 회계처리와 밸류에이션 이슈에 관한 연구」 · 7개 팀 중 3위 · 회계처리 파트와 발표 자료 담당</div>
             </li>
             <li>
@@ -506,7 +506,7 @@
       <h2>함께 일할 기회를 기다립니다</h2>
       <p>포트폴리오에 대한 질문이나 제안은 이메일로 편하게 연락해 주세요.</p>
       <div class="mail">
-        <a class="btn btn-primary" href="mailto:pyw3867@naver.com">✉ pyw3867@naver.com</a>
+        <a class="btn btn-primary" href="mailto:pyw3867@catholic.ac.kr">✉ pyw3867@catholic.ac.kr</a>
         <button class="btn btn-ghost" type="button" id="copy-mail">주소 복사</button>
       </div>
       <span class="toast" role="status" aria-live="polite"></span>
@@ -554,7 +554,7 @@
         ["문제", "토큰증권 관련 법령은 개정되었지만, 구체적인 회계기준과 사례가 부족해 판단의 근거를 직접 찾아야 했습니다."],
         ["내 역할", "4인 팀에서 회계처리 파트와 발표 자료(PPT) 제작을 맡았습니다."],
         ["방법", "자본시장법상 6가지 증권 유형과 K-IFRS 분류 기준을 검토했습니다. 토큰증권이 수익증권과 투자계약증권 중 어디에 가까운지 비교하고, 조달한 자금이 부채인지 자본인지 ‘회피할 수 없는 지급 의무가 있는가’를 기준으로 판단했습니다. 해외 사례도 비교해 근거를 쌓았고, 이 분석을 가치평가의 전제로 연결했습니다."],
-        ["결과", "2026 교내 회계학술제에서 7개 팀 중 3위로 우수상을 받았습니다. 이후 논문을 보완해 (사)한국국제회계학회 주관 2026 대학생 회계사례 경진대회 본선에 진출해 20여 개 팀 중 4위로 장려상을 받았습니다."],
+        ["결과", "2026 교내 회계학술제에서 7개 팀 중 3위로 우수상을 받았습니다. 이후 음악 저작재산권 STO를 중심으로 논문을 보완해 (사)한국국제회계학회 주관 2026 대학생 회계사례 경진대회 본선에 진출해 20여 개 팀 중 4위로 장려상을 받았습니다."],
         ["배운 점", "재무 업무에서 중요한 것은 답을 빨리 찾는 것이 아니라, 규정과 근거를 확인해 믿을 수 있는 답을 만드는 것임을 배웠습니다."]
       ]
     }
@@ -617,8 +617,8 @@
   /* ---------- 이메일 복사 ---------- */
   const toast = document.querySelector(".toast");
   document.getElementById("copy-mail").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText("pyw3867@naver.com"); toast.textContent = "이메일 주소를 복사했어요."; }
-    catch { toast.textContent = "복사가 안 되면 pyw3867@naver.com 을 직접 적어 주세요."; }
+    try { await navigator.clipboard.writeText("pyw3867@catholic.ac.kr"); toast.textContent = "이메일 주소를 복사했어요."; }
+    catch { toast.textContent = "복사가 안 되면 pyw3867@catholic.ac.kr 을 직접 적어 주세요."; }
     setTimeout(() => toast.textContent = "", 2500);
   });
 
