@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>박여원 | 회계학과 · 재무 포트폴리오</title>
-<meta name="description" content="회계학과 박여원의 포트폴리오 — 세무회계 인턴 3년, STO 회계처리 논문 수상, 기업 리서치 경험">
+<title>박여원 | 가톨릭대학교 회계학과 · 원무·재무 포트폴리오</title>
+<meta name="description" content="가톨릭대학교 회계학과 박여원의 포트폴리오 — 세무회계 우수인턴(거래처 200여 곳 4대보험·인건비·부가세), 엑셀·VBA 업무 개선, STO 논문 수상">
 <style>
   :root{
     --navy:#14284b; --navy-2:#1f3a68; --navy-soft:#e8edf6; --ink:#1b2333;
@@ -98,7 +98,7 @@
   .more:hover{text-decoration:underline}
 
   /* Skills */
-  .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .skill h3{font-size:1.05rem;color:var(--navy);margin-bottom:6px;display:flex;align-items:center;gap:10px}
   .skill h3 i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;font-size:.95rem}
   .skill p{color:var(--muted);font-size:.94rem}
@@ -116,6 +116,13 @@
   .t-title{font-size:1.08rem;font-weight:700;color:var(--navy);margin:2px 0 6px}
   .t-body{color:var(--muted);font-size:.94rem}
   .t-body ul{margin:6px 0 0 18px}
+
+  .exp-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;align-items:start}
+  .exp-h{font-size:1.05rem;color:var(--navy);margin-bottom:20px}
+  .t-body b{color:var(--navy-2)}
+  .quote{margin-top:24px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:30px 32px;box-shadow:var(--shadow)}
+  .quote blockquote{font-size:1.08rem;line-height:1.75;font-weight:600}
+  .quote figcaption{margin-top:12px;font-size:.85rem;color:#b9c6e2}
 
   /* Contact */
   .contact{background:var(--navy);color:#fff;text-align:center}
@@ -147,7 +154,8 @@
     .hero-grid{grid-template-columns:1fr;gap:36px}
     .scene-box{max-width:520px;margin-inline:auto;width:100%}
     .about-grid{grid-template-columns:1fr}
-    .projects{grid-template-columns:repeat(2,1fr)}
+    .projects,.skills{grid-template-columns:repeat(2,1fr)}
+    .exp-grid{grid-template-columns:1fr}
   }
   @media (max-width:720px){
     .menu-btn{display:block}
@@ -164,6 +172,8 @@
     .stat b{font-size:1.15rem}
     .card,.project{padding:22px}
     .facts span{flex-basis:64px}
+    .quote{padding:24px 22px}
+    .quote blockquote{font-size:1rem}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -194,13 +204,13 @@
   <div class="hero" id="top">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow">회계학과 · 재무팀 지원</span>
-        <h1>숫자 뒤의 흐름을 읽는<br><em>재무 인재</em>, 박여원입니다</h1>
-        <p class="lead">세무회계 사무소에서 3년 동안 실무를 익히고, 토큰증권(STO)의 회계처리와 가치평가를 연구했습니다. 정확한 장부에서 시작해 기업의 가치를 설명하는 재무 담당자가 되고 싶습니다.</p>
+        <span class="eyebrow">가톨릭대학교 회계학과 · 의료원 원무·재무 지원</span>
+        <h1>정확한 숫자와 <em>따뜻한 응대</em>로<br>병원을 뒷받침하는 박여원입니다</h1>
+        <p class="lead">세무회계 사무소에서 3년 동안 거래처 200여 곳의 신고 업무와 전화 응대를 함께 해 왔습니다. 엑셀로 확인 작업을 개선한 꼼꼼함과, 먼저 듣고 쉽게 설명하는 태도로 가톨릭대학교 의료원의 원무·재무 업무에 기여하고 싶습니다.</p>
         <div class="stats">
           <div class="stat"><b>4.0<small style="font-size:.8rem"> / 4.5</small></b><small>전공 학점</small></div>
           <div class="stat"><b>3년</b><small>세무회계 인턴</small></div>
-          <div class="stat"><b>2회</b><small>논문 수상</small></div>
+          <div class="stat"><b>200+</b><small>거래처 (인턴 2인)</small></div>
         </div>
         <div class="btns">
           <a class="btn btn-primary" href="#projects">프로젝트 보기 →</a>
@@ -310,7 +320,7 @@
           </div>
         </div>
         <div class="scene-caption">
-          <p id="scene-desc">듀얼 모니터로 장부(스프레드시트)와 실적 차트를 함께 보는 작업실이에요. 숫자를 정확히 정리하고, 그 흐름을 읽어 설명하는 제 일하는 방식을 그렸어요.</p>
+          <p id="scene-desc">듀얼 모니터로 엑셀 장부와 차트를 함께 보는 작업실이에요. 숫자를 하나하나 대조해 확인하고, 그 결과를 알기 쉽게 설명하는 제 일하는 방식을 그렸어요.</p>
           <button class="pause-btn" type="button" aria-pressed="false">움직임 멈춤</button>
         </div>
       </div>
@@ -322,24 +332,30 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="num">01 · ABOUT</div>
-        <h2>정확한 기록에서 시작해,<br>기업의 가치를 설명합니다</h2>
+        <h2>의료진이 환자 곁을 지킬 수 있도록,<br>그 뒤에서 정확한 행정을 하겠습니다</h2>
       </div>
       <div class="about-grid">
         <div class="card about-text reveal">
-          <p>회계학을 전공하며 <strong>전공 학점 4.0/4.5</strong>로 재무회계의 기본기를 다졌습니다. 2023년 12월부터는 <strong>온누리세무회계</strong>에서 학기 중에는 주 2회, 방학에는 풀타임으로 일하며 실제 장부와 신고 업무가 돌아가는 방식을 익혔습니다.</p>
-          <p>실무에서 쌓은 감각을 연구로 넓혀, 캡스톤 디자인에서 <strong>STO(토큰증권)의 회계처리와 가치평가</strong>를 주제로 논문을 썼고 국제회계학회 장려상과 교내대회 우수상을 받았습니다.</p>
-          <p>금융학회 기업 리서치와 교내 컨퍼런스 예산 기획까지 경험하며, 숫자를 맞추는 일과 숫자로 의사결정을 돕는 일 모두에 관심을 갖게 되었습니다. 이 경험을 바탕으로 <strong>재무팀</strong>에서 일하고 싶습니다.</p>
+          <p>가톨릭대학교에서 회계학을 전공하며 <strong>학점 4.0/4.5</strong>로 기본기를 다졌습니다. 1학년이던 2023년 12월부터 3년간 <strong>온누리세무회계</strong>의 세무회계 실무 인턴으로 일하며, 프랜차이즈 카페·음식점 위주의 <strong>거래처 200여 곳</strong>을 인턴 2명이 함께 맡아 4대보험·인건비·부가세 업무를 처리했습니다.</p>
+          <p>인쇄 설정도 몰랐던 제가 <strong>‘오늘 모른 것은 오늘 채운다’</strong>는 원칙으로 엑셀을 공부했고, 함수와 VBA로 확인 작업을 바꿔 <strong>며칠씩 걸리던 자료 정리를 한두 시간으로</strong> 줄였습니다. 그 결과 대표 공인회계사님께 <strong>우수인턴사원 추천서</strong>를 받았습니다.</p>
+          <p>숫자만큼 사람도 중요하다고 생각합니다. 사무소에서 매일 거래처 전화를 받았고, 식당에서 2년 9개월 일하며 사장님께 <strong>“10년 동안 이렇게 손님께 싹싹한 직원은 처음”</strong>이라는 말을 들었습니다. 정확한 숫자와 따뜻한 응대로 모교 의료원의 <strong>원무·재무 업무</strong>에 기여하고 싶습니다.</p>
         </div>
         <div class="card reveal">
           <ul class="facts">
-            <li><span>전공</span><b>회계학과</b></li>
+            <li><span>학교</span><b>가톨릭대학교 회계학과</b></li>
             <li><span>학점</span><b>4.0 / 4.5</b></li>
-            <li><span>희망 직무</span><b>재무팀 (재무회계 · 자금 · 예산)</b></li>
-            <li><span>실무</span><b>온누리세무회계 인턴 3년</b></li>
-            <li><span>수상</span><b>국제회계학회 장려상 · 교내대회 우수상</b></li>
+            <li><span>희망 직무</span><b>가톨릭대학교 의료원 원무 · 재무</b></li>
+            <li><span>실무</span><b>온누리세무회계 인턴 3년 · 우수인턴 추천</b></li>
+            <li><span>자격증</span><b>투자자산운용사 · ESG경영전문가</b></li>
+            <li><span>어학</span><b>TOEIC Speaking IH (140)</b></li>
+            <li><span>수상</span><b>교내 회계학술제 우수상 · 한국국제회계학회 장려상</b></li>
           </ul>
         </div>
       </div>
+      <figure class="quote reveal">
+        <blockquote>“어떤 새로운 일에도 업무 습득 능력이 매우 탁월하며 … 급박한 마감기한을 잘 마무리할 수 있도록 도와준 사례가 매우 많아, 몇 년이 지나도 잊히지 않을 것 같은 고마운 인턴사원.”</blockquote>
+        <figcaption>온누리세무회계 대표 공인회계사·세무사, 「우수인턴사원 추천 및 경력증명서」(2026.07) 중</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -353,23 +369,25 @@
       </div>
       <div class="projects">
         <article class="project reveal">
-          <span class="tag">캡스톤 디자인 · 논문</span>
-          <h3>STO(토큰증권)의 회계처리와 가치평가</h3>
-          <p>새로운 자산인 토큰증권을 기존 회계기준으로 어떻게 인식·측정하고, 어떤 방법으로 가치를 평가할 수 있는지 연구했습니다.</p>
-          <div class="awards"><span class="award">🏅 국제회계학회 장려상</span><span class="award">🏆 교내대회 우수상</span></div>
+          <span class="tag">업무 개선 · 세무회계 인턴</span>
+          <h3>엑셀 함수·VBA로 부가세 신고자료 대사 개선</h3>
+          <p>VLOOKUP·INDEX·MATCH와 VBA로 입금 내역과 누락 여부를 대사해, 며칠 걸리던 자료 정리를 한두 시간으로 줄였습니다.</p>
+          <div class="awards"><span class="award">⏱ 며칠 → 1~2시간</span></div>
+          <button class="more" type="button" data-project="excel">자세히 보기 →</button>
+        </article>
+        <article class="project reveal">
+          <span class="tag">응대 · 세무회계 인턴</span>
+          <h3>1,000여 호실 레지던스 호텔 부가세 신고와 소유주 응대</h3>
+          <p>많은 소유주의 부가세 신고를 맡아, 감정이 격해진 문의에도 먼저 듣고 쉬운 말로 설명하며 신뢰를 얻었습니다.</p>
+          <div class="awards"><span class="award">💬 대표님 응대 칭찬</span></div>
+          <button class="more" type="button" data-project="hotel">자세히 보기 →</button>
+        </article>
+        <article class="project reveal">
+          <span class="tag">논문 · 4인 팀</span>
+          <h3>STO 법제화에 따른 회계처리와 밸류에이션 이슈 연구</h3>
+          <p>기준이 정해지지 않은 토큰증권의 회계처리 파트를 맡아, 법령과 K-IFRS를 근거로 부채·자본 분류를 판단했습니다.</p>
+          <div class="awards"><span class="award">🏆 교내 회계학술제 우수상</span><span class="award">🏅 한국국제회계학회 장려상</span></div>
           <button class="more" type="button" data-project="sto">자세히 보기 →</button>
-        </article>
-        <article class="project reveal">
-          <span class="tag">금융학회 컨센서스 3기</span>
-          <h3>기업 리서치 활동</h3>
-          <p>관심 기업의 사업 구조와 재무제표를 분석하고, 투자 관점에서 기업을 설명하는 리서치를 진행했습니다.</p>
-          <button class="more" type="button" data-project="research">자세히 보기 →</button>
-        </article>
-        <article class="project reveal">
-          <span class="tag">학생혁신서포터즈 5기</span>
-          <h3>교내 컨퍼런스 예산 수립 · 기획</h3>
-          <p>컨퍼런스팀에서 예산 수립을 포함한 기획서 작성, 장소 대여, 비전혁신원 홍보를 맡았습니다.</p>
-          <button class="more" type="button" data-project="conference">자세히 보기 →</button>
         </article>
       </div>
     </div>
@@ -384,24 +402,34 @@
       </div>
       <div class="skills">
         <div class="card skill reveal">
-          <h3><i>X</i>Excel</h3>
-          <p>자료 정리·집계와 실무 서식 작성에 익숙합니다. 인턴 업무와 리서치, 예산 기획에서 꾸준히 사용했습니다.</p>
-          <div class="chips"><span class="chip">함수 · 수식</span><span class="chip">피벗 테이블</span><span class="chip">데이터 정리</span></div>
+          <h3><i>X</i>Excel · VBA · PPT</h3>
+          <p>함수로 자료를 대조하고, 복잡한 확인 작업은 ChatGPT·Gemini에 VBA 코드를 물어 적용한 뒤 코드로 검증했습니다. 엑셀 숙련도 상, 파워포인트 중상입니다.</p>
+          <div class="chips"><span class="chip">VLOOKUP</span><span class="chip">INDEX · MATCH</span><span class="chip">VBA</span><span class="chip">AI 활용</span></div>
         </div>
         <div class="card skill reveal">
-          <h3><i>D</i>더존 위하고</h3>
-          <p>세무회계 사무소 실무 환경에서 더존 위하고를 사용해 본 경험이 있습니다.</p>
-          <div class="chips"><span class="chip">회계 프로그램</span><span class="chip">세무회계 실무</span></div>
+          <h3><i>✓</i>4대보험 · 인건비 · 부가세</h3>
+          <p>더존 위하고로 4대보험 취득·상실 신고, 근로 형태별 급여대장 작성, 간이지급명세서 제출, 음식업 부가세 신고를 처리했습니다.</p>
+          <div class="chips"><span class="chip">4대보험</span><span class="chip">급여대장</span><span class="chip">원천세</span><span class="chip">부가세</span><span class="chip">홈택스</span><span class="chip">더존 위하고</span></div>
         </div>
         <div class="card skill reveal">
-          <h3><i>₩</i>회계 · 재무 지식</h3>
-          <p>전공 학점 4.0/4.5의 재무회계 기본기에, STO 논문을 쓰며 새로운 자산의 회계처리와 가치평가를 깊이 공부했습니다.</p>
-          <div class="chips"><span class="chip">재무회계</span><span class="chip">가치평가</span><span class="chip">재무제표 분석</span></div>
+          <h3><i>☎</i>응대 · 소통</h3>
+          <p>사무소에서 매일 거래처 전화를 받았고, 식당에서 2년 9개월 동안 손님을 응대했습니다. 상대의 말을 먼저 듣고 쉽게 설명합니다.</p>
+          <div class="chips"><span class="chip">전화 응대</span><span class="chip">민원 대응</span><span class="chip">쉬운 설명</span></div>
         </div>
         <div class="card skill reveal">
-          <h3><i>✎</i>기획 · 문서 작성</h3>
-          <p>컨퍼런스 예산 수립과 기획서 작성, 기업 리서치 보고서와 논문 작성을 통해 숫자를 근거로 설명하는 글쓰기를 익혔습니다.</p>
-          <div class="chips"><span class="chip">예산 수립</span><span class="chip">기획서</span><span class="chip">리서치 보고서</span></div>
+          <h3><i>₩</i>회계 · 세법 지식</h3>
+          <p>학점 4.0/4.5의 재무회계 기본기에, 실무에서 하던 일의 이유를 알기 위해 소득세법을 따로 공부하고 있습니다.</p>
+          <div class="chips"><span class="chip">재무회계</span><span class="chip">K-IFRS</span><span class="chip">소득세법</span></div>
+        </div>
+        <div class="card skill reveal">
+          <h3><i>▶</i>콘텐츠 · 디지털</h3>
+          <p>사무소가 처음 시작한 유튜브 채널의 롱폼·숏폼 영상을 편집 프로그램부터 새로 배워 완성했고, 카카오 채널과 홈페이지도 관리했습니다.</p>
+          <div class="chips"><span class="chip">Vrew</span><span class="chip">CapCut</span><span class="chip">유튜브</span><span class="chip">카카오 채널</span></div>
+        </div>
+        <div class="card skill reveal">
+          <h3><i>A</i>자격증 · 어학</h3>
+          <p>투자자산운용사와 ESG경영전문가 자격을 갖췄고, TOEIC Speaking IH(140) 수준으로 영어 의사소통이 가능합니다.</p>
+          <div class="chips"><span class="chip">투자자산운용사</span><span class="chip">ESG경영전문가</span><span class="chip">TOEIC Speaking IH</span></div>
         </div>
       </div>
     </div>
@@ -414,31 +442,59 @@
         <div class="num">04 · EXPERIENCE</div>
         <h2>경력과 활동</h2>
       </div>
-      <div class="card reveal">
-        <ol class="timeline">
-          <li class="now">
-            <div class="t-date">2023.12 – 2026.12</div>
-            <div class="t-title">온누리세무회계 · 인턴</div>
-            <div class="t-body">학기 중 주 2회 파트타임, 방학 중 풀타임으로 3년간 근무했습니다. 실제 고객사의 회계·세무 업무 흐름을 가까이에서 익혔습니다.</div>
-          </li>
-          <li>
-            <div class="t-date">2025.08 – 2025.12</div>
-            <div class="t-title">가톨릭대 금융학회 컨센서스 3기 · 기업 리서치</div>
-            <div class="t-body">기업 분석과 리서치 활동에 참여했습니다.</div>
-          </li>
-          <li>
-            <div class="t-date">캡스톤 디자인</div>
-            <div class="t-title">STO의 회계처리와 가치평가 논문</div>
-            <div class="t-body">국제회계학회 장려상, 교내대회 우수상</div>
-          </li>
-          <li>
-            <div class="t-date">2024.08 – 2024.12</div>
-            <div class="t-title">비전혁신원 학생혁신서포터즈 5기 · 컨퍼런스팀</div>
-            <div class="t-body">
-              <ul><li>예산 수립 등 기획서 작성</li><li>컨퍼런스 장소 대여</li><li>비전혁신원 홍보</li></ul>
-            </div>
-          </li>
-        </ol>
+      <div class="exp-grid">
+        <div class="card reveal">
+          <h3 class="exp-h">실무 경력</h3>
+          <ol class="timeline">
+            <li class="now">
+              <div class="t-date">2023.12 – 2026.12 (재직 중)</div>
+              <div class="t-title">온누리세무회계 · 세무회계 실무 인턴</div>
+              <div class="t-body">학기 중 주 2회, 방학 중 주 5일 근무 · 우수인턴사원 추천
+                <ul>
+                  <li><b>4대보험</b> 사업장 성립·취득·상실 신고, 단시간 근로자 고용·산재보험 신고</li>
+                  <li><b>인건비</b> 정규직·단시간·일용직·3.3% 사업소득자 급여대장 작성, 일용직 월 7일 초과 여부 검토, 간이지급명세서·근로내용확인신고서 제출</li>
+                  <li><b>부가세</b> 음식업 부가세 신고서 작성·홈택스 신고, 기타 업종 기초자료 수집, 엑셀로 신고자료 대사·최종 검토</li>
+                  <li><b>유튜브</b> 사무소 첫 유튜브 롱폼·숏폼 편집 (Vrew, CapCut)</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="t-date">2023.07 – 2026.03</div>
+              <div class="t-title">홍대 카레츠 · 아르바이트</div>
+              <div class="t-body">서빙과 주방 보조 · 사장님께 “10년 동안 이렇게 손님께 싹싹한 직원은 처음”이라는 말을 들었습니다.</div>
+            </li>
+            <li>
+              <div class="t-date">2022.11 – 2023.08</div>
+              <div class="t-title">샐러디 망원역점 · 아르바이트</div>
+              <div class="t-body">샐러드 제조와 배달 관리</div>
+            </li>
+          </ol>
+        </div>
+        <div class="card reveal">
+          <h3 class="exp-h">수상 · 활동</h3>
+          <ol class="timeline">
+            <li>
+              <div class="t-date">2026</div>
+              <div class="t-title">한국국제회계학회 주관 대학생 회계사례 경진대회 · 장려상</div>
+              <div class="t-body">교내 수상 논문을 보완해 본선에 진출했고, 20여 개 팀 중 4위를 했습니다.</div>
+            </li>
+            <li>
+              <div class="t-date">2026</div>
+              <div class="t-title">교내 회계학술제 · 우수상</div>
+              <div class="t-body">「STO 법제화에 따른 회계처리와 밸류에이션 이슈에 관한 연구」 · 7개 팀 중 3위 · 회계처리 파트와 발표 자료 담당</div>
+            </li>
+            <li>
+              <div class="t-date">2025.08 – 2025.12</div>
+              <div class="t-title">UIC 소속 금융학회 컨센서스 3기</div>
+              <div class="t-body">기업 리서치 활동으로 산업 분석, 재무 분석, 가치평가를 하고 보고서를 작성·발표했습니다.</div>
+            </li>
+            <li>
+              <div class="t-date">2024.08 – 2024.12</div>
+              <div class="t-title">비전혁신원 학생혁신서포터즈 5기 · 컨퍼런스팀</div>
+              <div class="t-body">20명 규모 교내 행사 3회의 예산 기획서 작성, 장소 대여, 홍보를 맡았습니다.</div>
+            </li>
+          </ol>
+        </div>
       </div>
     </div>
   </section>
@@ -472,34 +528,34 @@
 (() => {
   /* ---------- 프로젝트 상세 내용 ---------- */
   const PROJECTS = {
+    excel: {
+      title: "엑셀 함수·VBA로 신고 자료 확인 작업 개선",
+      items: [
+        ["문제", "거래처 200여 곳의 부가세 신고 자료를 인턴 2명이 확인해야 했습니다. 입금 내역과 누락 여부를 눈으로 대조하다 보니 자료 정리에 며칠씩 걸리고 실수 위험도 컸습니다."],
+        ["내 역할", "인쇄 설정도 몰랐던 1학년 때부터 엑셀을 매일 밤 공부해, 사무소의 엑셀 업무를 맡게 되었습니다."],
+        ["방법", "엑셀로 받을 수 있는 자료는 모두 내려받아 VLOOKUP·INDEX·MATCH 등 함수로 입금 내역과 누락 여부를 대조했습니다. 함수로 어려운 복잡한 확인은 ChatGPT·Gemini에 VBA 코드를 물어 적용하고, 그 코드로 다시 검증했습니다. 실수가 생기면 체크리스트와 확인 절차를 만들어 반복되지 않게 했습니다."],
+        ["결과", "며칠씩 걸리던 자료 정리 업무를 한두 시간 안에 마칠 수 있게 되었고, 부가세 신고자료 대사와 최종 검토를 맡게 되었습니다. 대표 공인회계사님께 우수인턴사원 추천서를 받았습니다."],
+        ["배운 점", "반복되는 일은 더 나은 방법으로 바꿀 수 있다는 것을 배웠습니다. 수납·정산처럼 건수가 많은 병원 원무·재무 업무에서도 정확성과 속도를 함께 높이는 데 활용하겠습니다."]
+      ]
+    },
+    hotel: {
+      title: "1,000여 호실 레지던스 호텔 부가세 신고와 소유주 응대",
+      items: [
+        ["문제", "1,000여 호실 규모 레지던스 호텔의 부가세 신고를 맡으면서 여러 소유주의 문의를 받았습니다. “적자인데 왜 세금을 내느냐”처럼 감정이 격해진 문의도 많았습니다."],
+        ["내 역할", "부가세 신고 업무를 담당하며 소유주의 전화 문의에 직접 응대했습니다."],
+        ["방법", "처음부터 답을 설명하기보다 상대의 입장을 먼저 이해하려고 했습니다. 이후 궁금해하는 부분을 정확히 짚어 이해하기 쉬운 말로 설명했습니다."],
+        ["결과", "대표님께 응대 방식을 좋게 평가받았습니다."],
+        ["배운 점", "정확한 답만큼 전달하는 방식이 중요하다는 것을 배웠습니다. 진료비나 수납에 대해 문의하는 환자와 보호자에게도 먼저 듣고 쉽게 설명하는 직원이 되겠습니다."]
+      ]
+    },
     sto: {
-      title: "STO(토큰증권)의 회계처리와 가치평가",
+      title: "STO 법제화에 따른 회계처리와 밸류에이션 이슈에 관한 연구",
       items: [
-        ["문제", "토큰증권(STO)은 새로운 형태의 자산이라, 기존 회계기준으로 어떻게 분류하고 측정해야 하는지 기준이 아직 명확하지 않았습니다."],
-        ["내 역할", "캡스톤 디자인 논문 작성에 참여해 STO의 회계처리 방안과 가치평가 방법을 연구했습니다."],
-        ["방법", "관련 회계기준과 선행 연구를 검토해 STO의 자산 성격을 분류하고, 상황별 회계처리와 적용할 수 있는 가치평가 방법을 비교했습니다."],
-        ["결과", "국제회계학회 장려상, 교내대회 우수상을 받았습니다."],
-        ["배운 점", "새로운 거래가 등장했을 때 기준서의 원칙으로 돌아가 판단하는 법, 그리고 복잡한 내용을 근거와 함께 설득력 있게 정리하는 법을 배웠습니다."]
-      ]
-    },
-    research: {
-      title: "금융학회 컨센서스 3기 · 기업 리서치",
-      items: [
-        ["기간", "2025.08 – 2025.12"],
-        ["문제", "재무제표의 숫자만으로는 기업을 이해하기 어렵기 때문에, 사업 구조와 산업 환경을 함께 보는 분석이 필요했습니다."],
-        ["내 역할", "가톨릭대 금융학회 컨센서스 3기로 기업 리서치 활동에 참여했습니다."],
-        ["방법", "기업의 공시 자료와 재무제표를 바탕으로 사업 구조와 실적 흐름을 정리하고, 리서치 결과를 공유했습니다."],
-        ["배운 점", "회계 숫자를 기업 가치와 연결해 읽는 시각을 길렀고, 재무팀에서 경영진에게 숫자를 설명하는 일에 관심이 커졌습니다."]
-      ]
-    },
-    conference: {
-      title: "교내 컨퍼런스 예산 수립 · 기획",
-      items: [
-        ["기간", "2024.08 – 2024.12 · 비전혁신원 학생혁신서포터즈 5기 컨퍼런스팀"],
-        ["문제", "정해진 예산 안에서 교내 컨퍼런스를 준비하고, 많은 학생이 참여하도록 알려야 했습니다."],
-        ["내 역할", "예산 수립을 포함한 기획서 작성, 장소 대여, 비전혁신원 홍보를 맡았습니다."],
-        ["방법", "필요한 항목별로 비용을 나눠 예산을 세우고 기획서로 정리했으며, 장소 섭외와 홍보 일정을 함께 관리했습니다."],
-        ["배운 점", "예산은 숫자를 맞추는 일을 넘어 우선순위를 정하는 의사결정이라는 것을 배웠습니다. 재무팀의 예산 관리 업무와 직접 이어지는 경험입니다."]
+        ["문제", "토큰증권 관련 법령은 개정되었지만, 구체적인 회계기준과 사례가 부족해 판단의 근거를 직접 찾아야 했습니다."],
+        ["내 역할", "4인 팀에서 회계처리 파트와 발표 자료(PPT) 제작을 맡았습니다."],
+        ["방법", "자본시장법상 6가지 증권 유형과 K-IFRS 분류 기준을 검토했습니다. 토큰증권이 수익증권과 투자계약증권 중 어디에 가까운지 비교하고, 조달한 자금이 부채인지 자본인지 ‘회피할 수 없는 지급 의무가 있는가’를 기준으로 판단했습니다. 해외 사례도 비교해 근거를 쌓았고, 이 분석을 가치평가의 전제로 연결했습니다."],
+        ["결과", "2026 교내 회계학술제에서 7개 팀 중 3위로 우수상을 받았습니다. 이후 논문을 보완해 (사)한국국제회계학회 주관 2026 대학생 회계사례 경진대회 본선에 진출해 20여 개 팀 중 4위로 장려상을 받았습니다."],
+        ["배운 점", "재무 업무에서 중요한 것은 답을 빨리 찾는 것이 아니라, 규정과 근거를 확인해 믿을 수 있는 답을 만드는 것임을 배웠습니다."]
       ]
     }
   };
